@@ -19,6 +19,9 @@ export default defineConfig({
           href: "https://github.com/nitesh10201/cmdshelf",
         },
       ],
+      components: {
+        SocialIcons: "./src/components/HeaderLinks.astro",
+      },
       tableOfContents: false,
     }),
   ],
