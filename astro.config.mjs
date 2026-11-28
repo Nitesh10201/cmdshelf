@@ -4,7 +4,7 @@ import starlight from "@astrojs/starlight";
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://Nitesh10201.github.io",
+  site: "https://nitesh10201.github.io",
   base: "/cmdshelf",
   integrations: [
     starlight({
@@ -16,7 +16,7 @@ export default defineConfig({
         {
           icon: "github",
           label: "GitHub",
-          href: "https://github.com/Nitesh10201/cmdshelf",
+          href: "https://github.com/nitesh10201/cmdshelf",
         },
       ],
       tableOfContents: false,
