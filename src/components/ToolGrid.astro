@@ -1,0 +1,37 @@
+---
+import { getCollection } from "astro:content";
+import { CardGrid, LinkCard } from "@astrojs/starlight/components";
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const docs = await getCollection("docs");
+
+const tools = docs
+  .filter((entry) => /\/docs\/[^/]+\/index\.mdx?$/.test(entry.filePath ?? ""))
+  .map((entry) => {
+    const slug = entry.id.replace(/\/index$/, "");
+    const { title, description } = entry.data;
+    if (!description) {
+      throw new Error(
+        `Tool "${slug}": index.md needs a one-line description for its home card.`,
+      );
+    }
+    return { slug, title, description };
+  })
+  .sort((a, b) =>
+    a.title.localeCompare(b.title, "en", { sensitivity: "base" }),
+  );
+---
+
+{tools.length === 0 ? (
+  <p>No tools yet.</p>
+) : (
+  <CardGrid>
+    {tools.map((tool) => (
+      <LinkCard
+        title={tool.title}
+        description={tool.description}
+        href={`${base}/${tool.slug}/`}
+      />
+    ))}
+  </CardGrid>
+)}
