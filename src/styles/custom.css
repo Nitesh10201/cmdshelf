@@ -1,0 +1,35 @@
+:root {
+  /* prev/next links */
+  --cs-pagination-gap: 0.5rem;
+  --cs-pagination-padding: 0.6rem 0.9rem;
+  --cs-pagination-radius: 0.375rem;
+  --cs-pagination-title-size: var(--sl-text-base);
+}
+
+/* Smaller prev/next links */
+.pagination-links {
+  gap: var(--cs-pagination-gap);
+}
+
+.pagination-links a {
+  padding: var(--cs-pagination-padding);
+  border-radius: var(--cs-pagination-radius);
+  box-shadow: none;
+}
+
+.pagination-links .link-title {
+  font-size: var(--cs-pagination-title-size);
+}
+
+/* Logo only on small screens. The name stays readable to screen readers. */
+@media (max-width: 49.99rem) {
+  .site-title > span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
