@@ -1,10 +1,43 @@
+/* ==========================================================
+   1. Common variables: the same in light and dark themes
+   ========================================================== */
 :root {
   /* prev/next links */
   --cs-pagination-gap: 0.5rem;
   --cs-pagination-padding: 0.6rem 0.9rem;
   --cs-pagination-radius: 0.375rem;
   --cs-pagination-title-size: var(--sl-text-base);
+
+  /* platform badges */
+  --cs-badge-padding: 0.1rem 0.5rem;
+  --cs-badge-radius: 0.25rem;
+  --cs-badge-size: var(--sl-text-xs);
 }
+
+/* ==========================================================
+   2. Theme variables: colors that differ per theme
+   ========================================================== */
+
+/* Dark theme (Starlight's default) */
+:root,
+:root[data-theme="dark"] {
+  --cs-badge-env-bg: #1e3a8a;
+  --cs-badge-env-text: #bfdbfe;
+  --cs-badge-req-bg: #7f1d1d;
+  --cs-badge-req-text: #fecaca;
+}
+
+/* Light theme */
+:root[data-theme="light"] {
+  --cs-badge-env-bg: #dbeafe;
+  --cs-badge-env-text: #1e40af;
+  --cs-badge-req-bg: #fee2e2;
+  --cs-badge-req-text: #991b1b;
+}
+
+/* ==========================================================
+   3. Rules: these only use variables
+   ========================================================== */
 
 /* Smaller prev/next links */
 .pagination-links {
@@ -32,4 +65,27 @@
     clip-path: inset(50%);
     white-space: nowrap;
   }
+}
+
+/* Platform badges: blue = OS or shell, red = required software */
+.cs-env,
+.cs-req {
+  display: inline-block;
+  padding: var(--cs-badge-padding);
+  border-radius: var(--cs-badge-radius);
+  font-size: var(--cs-badge-size);
+  font-weight: 600;
+  line-height: 1.4;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.cs-env {
+  background: var(--cs-badge-env-bg);
+  color: var(--cs-badge-env-text);
+}
+
+.cs-req {
+  background: var(--cs-badge-req-bg);
+  color: var(--cs-badge-req-text);
 }

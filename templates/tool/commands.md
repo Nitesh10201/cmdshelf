@@ -4,6 +4,8 @@ sidebar:
   order: 2
 ---
 
+<!-- Platform badges: <span class="cs-env">Windows</span> (OS or shell), <span class="cs-req">Docker</span> (required software). No badge = works anywhere. -->
+
 ## Version and help
 
 ```bash
