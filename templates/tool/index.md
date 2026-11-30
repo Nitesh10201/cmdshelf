@@ -11,5 +11,7 @@ Official docs: [Tool command reference](https://example.com)
 
 ## I want to...
 
-- [Do the first thing](commands/#command-name)
-- [Do the second thing](commands/#another-command)
+<!-- Links start with /cmdshelf/, are lowercase, and use the tool's folder name. The build checks them. -->
+
+- [Do the first thing](/cmdshelf/tool-name/commands/#command-name)
+- [Do the second thing](/cmdshelf/tool-name/commands/#another-command)
