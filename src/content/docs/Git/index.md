@@ -1,0 +1,8 @@
+---
+title: Git
+description: Distributed version control system for tracking changes to files.
+---
+
+Git tracks changes to files and lets you save, compare and share versions of a project.
+
+Official docs: [Git command reference](https://git-scm.com/docs)
