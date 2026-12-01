@@ -1,7 +1,5 @@
 ---
 title: Troubleshooting
-sidebar:
-  order: 4
 ---
 
 ## Symptom or error message

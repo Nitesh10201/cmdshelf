@@ -1,7 +1,5 @@
 ---
 title: Config
-sidebar:
-  order: 3
 ---
 
 ## Setting name
