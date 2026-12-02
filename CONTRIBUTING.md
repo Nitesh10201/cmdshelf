@@ -31,9 +31,9 @@ Checklist for adding to CommandShelf. The build checks formatting, types and int
 
 ## Writing entries
 
-- **Command entry:** heading with the command name, a one-line description, **Use it to:** purpose line, **Arguments** only if there are any (`<required>`, `[optional]`), then 3 to 8 **Options** with one line each. Mark options you have used with ★.
-- **Tools you run directly** (`pytest`, `curl`): the first entry is named after the tool, for example `## pytest`. Its path or file arguments go under Arguments, and flags like `-v` go under Options.
-- **Tools with subcommands** (`git`, `docker`): options that apply to every subcommand go in one entry, `## git (global options)`. Check its anchor in the build.
+- **Command entry:** the heading is the full command as typed, including the tool name and any subcommand, for example `## git status` or `## git remote add`. Flags never go in the heading. Under it, outside any HTML tag: a one-line description, a **Use it to:** purpose line, and an **Example:** code block with one to three real commands. Then a collapsed `<details>` block with the summary "Arguments", only if the command has arguments (`<required>`, `[optional]`), and a collapsed `<details>` block with the summary "Options" holding 3 to 8 options with one line each. Never put the heading inside `<details>`, because its anchor is what links point to.
+- **Tools you run directly** (`pytest`, `curl`): the first entry is named after the tool, for example `## pytest`. Its path or file arguments go in the Arguments block, and flags like `-v` go in the Options block.
+- **Tools with subcommands** (`git`, `docker`): each subcommand is its own entry, headed by the full command (`## git status`). Options that apply to every subcommand go in one extra entry headed `## git (global options)`, the only heading that is not a typed command. It has the usual description, purpose line and example, then an Options block and no Arguments block. Its anchor should be `#git-global-options`. Confirm it when you write the first link to it, because the link check fails if it differs.
 - **Version and Help flags:** `--version` and `--help` stay in the "Version and Help" block and are never separate entries.
 - **Troubleshooting entry:** symptom as the heading, then **Cause** (why it happens) and **Fix**. State the cause, not only the fix.
 - **Badges:** no badge means it works on any machine. Syntax is in the comment at the top of `templates/tool/commands.md`, and the colors are explained on the legend page.
