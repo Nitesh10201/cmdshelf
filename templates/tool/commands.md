@@ -1,8 +1,12 @@
 ---
 title: Commands
+# Uncomment from the first entry on, so the contents list shows command names only:
+# tableOfContents:
+#   minHeadingLevel: 2
+#   maxHeadingLevel: 2
 ---
 
-<!-- Platform badges: <span class="cs-os">Windows</span> (OS or shell), <span class="cs-req">Docker</span> (required software). No badge = works anywhere. -->
+<!-- Platform badges: <span class="os-env">Windows</span> (OS or shell), <span class="cs-req">Docker</span> (required software). No badge = works anywhere. -->
 
 ## Version and Help
 
@@ -40,10 +44,15 @@ tool command --flag value
 <summary>Options</summary>
 
 - `-a, --all`: one-line description.
+  - **Valid values:** `a`, `b`.
+  - **Default:** `a`.
+  - **Note:** anything that does not fit above.
+  - **Config:** [`section.key`](/cmdshelf/tool/config/#sectionkey)
 - `-v, --verbose`: one-line description.
 
 </details>
 
+Add a labelled fact only when it matters, with these labels in this order. Put placeholders, values, variables and paths in backticks. No raw HTML for layout.
 Heading is the full command as typed (tool name plus subcommand), never flags. The one exception is the shared-options entry, "## tool (global options)".
 Heading, description, purpose line and example stay outside the details tags, so the heading keeps its anchor.
 Leave out the Arguments block when the command has no arguments. Options always has its own block.
