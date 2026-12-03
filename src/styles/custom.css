@@ -19,6 +19,9 @@
   --cs-details-summary-padding: 0.5rem 0.75rem;
   --cs-details-summary-size: var(--sl-text-sm);
   --cs-details-body-inset: 0.75rem;
+
+  /* table of contents */
+  --cs-toc-width: 12rem;
 }
 
 /* ==========================================================
@@ -125,4 +128,13 @@
 
 .sl-markdown-content details > :not(summary) {
   margin-inline: var(--cs-details-body-inset);
+}
+
+/* Narrower right-hand contents list. Starlight sizes the right strip from
+   --sl-sidebar-width, so redefining it on this element only leaves the left
+   sidebar untouched. Applies from 72rem up, where the list is shown. */
+@media (min-width: 72rem) {
+  .right-sidebar-container {
+    --sl-sidebar-width: var(--cs-toc-width);
+  }
 }
