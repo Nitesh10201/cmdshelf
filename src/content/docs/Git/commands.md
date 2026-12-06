@@ -39,10 +39,10 @@ git init -b main
 <details>
 <summary>Options</summary>
 
-- `-b <branch-name>, --initial-branch=<branch-name>`: Use `<branch-name>` for the initial branch in the newly created repository.
+- `-b <branch-name>`,`--initial-branch=<branch-name>`: Use `<branch-name>` for the initial branch in the newly created repository.
   - **Default:** `master`.
 - `--bare`: Create a bare repository.
-- `-q, --quiet`: Only print error and warning messages; all other output will be suppressed.
+- `-q`,`--quiet`: Only print error and warning messages; all other output will be suppressed.
 - `--shared[=<permissions>]`: Specify that the Git repository is to be shared amongst several users in a group.
   - **Valid values:** `umask` (same as `false`), `group` (same as `true`), `all` (same as `world` and `everybody`), or a 3-digit octal mode prefixed with `0`, such as `0660`.
   - **Default:** `umask`.
