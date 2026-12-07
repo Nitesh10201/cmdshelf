@@ -43,16 +43,16 @@ tool command --flag value
 <details>
 <summary>Options</summary>
 
-- `-a, --all`: one-line description.
+- `-a`, `--all`: one-line description.
   - **Valid values:** `a`, `b`.
   - **Default:** `a`.
   - **Note:** anything that does not fit above.
   - **Config:** [`section.key`](/cmdshelf/tool/config/#sectionkey)
-- `-v, --verbose`: one-line description.
+- `-v`, `--verbose`: one-line description.
 
 </details>
 
-Add a labelled fact only when it matters, with these labels in this order. Put placeholders, values, variables and paths in backticks. No raw HTML for layout.
+Add a labelled fact only when it matters, with these labels in this order. Put placeholders, values, variables and paths in backticks. Short and long forms are separate backtick spans, joined by a comma and a space outside the backticks. No raw HTML for layout.
 Heading is the full command as typed (tool name plus subcommand), never flags. The one exception is the shared-options entry, "## tool (global options)".
 Heading, description, purpose line and example stay outside the details tags, so the heading keeps its anchor.
 Leave out the Arguments block when the command has no arguments. Options always has its own block.
