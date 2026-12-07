@@ -30,7 +30,7 @@ mise use node@24 python@3.13
 <details>
 <summary>Arguments</summary>
 
-- `[<TOOL@VERSION>]`: Tool to add to the config file.
+- `[<TOOL@VERSION>]...`: Tool to add to the config file.
   - **Note:** Repeat it to add several tools. With no tool, `mise use` opens an interactive selector. Without a version, mise requests `latest` but reuses the newest installed version.
 
 </details>
