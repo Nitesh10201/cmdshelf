@@ -51,3 +51,45 @@ mise use node@24 python@3.13
   - **Valid values:** Absolute dates (such as `2024-06-01`), Relative durations (such as `90d` or `1y`).
 
 </details>
+
+## mise install
+
+Install the tools in your config, or specific tool versions.
+
+**Use it to:** Install the tools your config requests that are not installed yet, or install specific tool versions.
+
+**Example:**
+
+```bash
+mise install -v node@24 python@3.13
+```
+
+<details>
+<summary>Arguments</summary>
+
+- `[<TOOL@VERSION>]...`: Tools to install.
+  - **Note:** Repeat it to install several tools. With no arguments, installs every tool version your config requests that is not installed yet. Installing does not add a tool to your config, so a tool you have not configured is not on `PATH`.
+
+</details>
+
+<details>
+<summary>Options</summary>
+
+- `-f`,`--force`: Reinstall even if already installed.
+  - **Note:** With no `TOOL` arguments, reinstalls every configured tool.
+- `-n`,`--dry-run`: Show what would be installed, without installing anything.
+- `-v`,`--verbose`: Show installer output.
+  - **Note:** Prints each backend's download, configure, and compile output.
+- `--minimum-release-age <AGE>`: Only install versions released before a date or at least a duration ago.
+  - **Valid values:** Absolute dates (such as `2024-06-01`), Relative durations (such as `90d` or `1y`).
+- `-j <JOBS>`,`--jobs <JOBS>`: How many tools to install in parallel.
+  - **Default:** `jobs` setting.
+  - **Note:** Values below 1 are treated as 1.
+- `--include-task-tools`: Also install tools required by tasks in the current scope.
+  - **Note:** This prepares task tools without running task commands or dependencies.
+- `--include-lazy`: Also install tools configured with `lazy = true`.
+  - **Note:** By default, a bare `mise install` leaves lazy tools to be installed the first time you run one of their commands.
+- `--monorepo`: Also install tools from every config root in `[monorepo].config_roots`.
+  - **Note:** Requires `monorepo_root = true` and an explicit `config_roots` list in the monorepo root's config. Uses the active `MISE_ENV`.
+
+</details>

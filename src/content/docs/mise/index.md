@@ -10,3 +10,4 @@ Official docs: [mise command reference](https://mise.jdx.dev/cli/)
 ## I want to...
 
 - [Add a tool to config file](/cmdshelf/mise/commands/#mise-use)
+- [Install a tool](/cmdshelf/mise/commands/#mise-install)
