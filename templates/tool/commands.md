@@ -6,7 +6,7 @@ title: Commands
 #   maxHeadingLevel: 2
 ---
 
-<!-- Platform badges: <span class="os-env">Windows</span> (OS or shell), <span class="cs-req">Docker</span> (required software). No badge = works anywhere. -->
+<!-- Platform badges: <span class="cs-env">Windows</span> (OS or shell), <span class="cs-req">Docker</span> (required software). No badge = works anywhere. -->
 
 ## Version and Help
 
