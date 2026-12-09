@@ -43,12 +43,12 @@ tool command --flag value
 <details>
 <summary>Options</summary>
 
-- `-a`, `--all`: one-line description.
+- `-a`,`--all`: one-line description.
   - **Valid values:** `a`, `b`.
   - **Default:** `a`.
   - **Note:** anything that does not fit above.
   - **Config:** [`section.key`](/cmdshelf/tool/config/#sectionkey)
-- `-v`, `--verbose`: one-line description.
+- `-v`,`--verbose`: one-line description.
 
 </details>
 
