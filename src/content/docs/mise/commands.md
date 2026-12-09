@@ -93,3 +93,35 @@ mise install -v node@24 python@3.13
   - **Note:** Requires `monorepo_root = true` and an explicit `config_roots` list in the monorepo root's config. Uses the active `MISE_ENV`.
 
 </details>
+
+## mise unuse
+
+Remove tool requests from config files and prune unused installations.
+
+**Use it to:** Remove a tool's version request from your config, uninstalling it if nothing else still needs it.
+
+**Example:**
+
+```bash
+mise unuse --no-prune node@24 python@3.13
+```
+
+<details>
+<summary>Arguments</summary>
+
+- `<INSTALLED_TOOL@VERSION>…`: Tools to remove from the config, with the version written as in the config.
+  - **Note:** Repeat it to remove several tools.
+
+</details>
+
+<details>
+<summary>Options</summary>
+
+- `--no-prune`: Do not also prune the installed version.
+  - **Note:** Without `--no-prune`, the installed versions the arguments name are pruned, but only when no remaining tracked config or tool stub needs them; mise says which file keeps one. A tool named without a version has all of its unused versions pruned.
+- `-g`,`--global`: Remove tools from global config file (`~/.config/mise/config.toml`) instead of the local one.
+- `-e <ENV>`,`--env <ENV>`: Edit mise.<ENV>.toml in the current directory, or .mise.<ENV>.toml if that exists.
+  - **Note:** Not the same as the global -E, which only chooses which config files are loaded.
+- `-p <PATH>`,`--path <PATH>`: Remove tools from this config file, or the config file in this directory.
+
+</details>

@@ -11,3 +11,4 @@ Official docs: [mise command reference](https://mise.jdx.dev/cli/)
 
 - [Add a tool to config file](/cmdshelf/mise/commands/#mise-use)
 - [Install a tool](/cmdshelf/mise/commands/#mise-install)
+- [Remove a tool from config file](/cmdshelf/mise/commands/#mise-unuse)
