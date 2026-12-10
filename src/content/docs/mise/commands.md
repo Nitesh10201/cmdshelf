@@ -125,3 +125,34 @@ mise unuse --no-prune node@24 python@3.13
 - `-p <PATH>`,`--path <PATH>`: Remove tools from this config file, or the config file in this directory.
 
 </details>
+
+## mise uninstall
+
+Remove installed tool versions.
+
+**Use it to:** Remove installed tool versions without editing your config files.
+
+**Example:**
+
+```bash
+mise uninstall node@22.0.0
+```
+
+<details>
+<summary>Arguments</summary>
+
+- `[<INSTALLED_TOOL@VERSION>]...`: Tools to uninstall.
+  - **Note:** Repeat it to uninstall several tools. Removes installed versions but does not edit `mise.toml`. `TOOL` can be left out when you pass `--all` or `--project`.
+
+</details>
+
+<details>
+<summary>Options</summary>
+
+- `-n`,`--dry-run`: Show what would change without changing anything.
+- `--project`: Remove the installed versions the nearest project config requests.
+  - **Note:** The project is the nearest directory, starting at the current one and moving up, that has a mise config file. It lists what it will remove and asks for confirmation unless `--yes` or a `--dry-run` is given. Tools set to a `path:` or `system` version are never removed.
+- `-a`,`--all`: Remove every installed version of the named tools, or of every tool when none is named.
+  - **Note:** Without `--all` a tool name or version prefix must match exactly one installed version.
+
+</details>
