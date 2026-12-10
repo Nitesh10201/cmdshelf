@@ -109,7 +109,7 @@ mise unuse --no-prune node@24 python@3.13
 <details>
 <summary>Arguments</summary>
 
-- `<INSTALLED_TOOL@VERSION>…`: Tools to remove from the config, with the version written as in the config.
+- `<INSTALLED_TOOL@VERSION>...`: Tools to remove from the config, with the version written as in the config.
   - **Note:** Repeat it to remove several tools.
 
 </details>
