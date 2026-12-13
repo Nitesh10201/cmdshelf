@@ -42,13 +42,7 @@ git init -b main
 - `-b <branch-name>`,`--initial-branch=<branch-name>`: Use `<branch-name>` for the initial branch in the newly created repository.
   - **Default:** `master`.
 - `--bare`: Create a bare repository.
-- `-q`,`--quiet`: Only print error and warning messages; all other output will be suppressed.
-- `--shared[=<permissions>]`: Specify that the Git repository is to be shared amongst several users in a group.
-  - **Valid values:** `umask` (same as `false`), `group` (same as `true`), `all` (same as `world` and `everybody`), or a 3-digit octal mode prefixed with `0`, such as `0660`.
-  - **Default:** `umask`.
-  - **Note:** `--shared` with no value means `group`.
-- `--separate-git-dir=<git-dir>`: Instead of initializing the repository as a directory to either `$GIT_DIR` or `./.git/`, create a text file there containing the path to the actual repository.
-  - **Note:** If this is a reinitialization, the repository will be moved to the specified path.
 - `--template=<template-directory>`: Specify the directory from which templates will be used.
+- `-q`,`--quiet`: Only print error and warning messages; all other output will be suppressed.
 
 </details>
