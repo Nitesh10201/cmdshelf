@@ -21,6 +21,15 @@ export default defineConfig({
           href: "https://github.com/nitesh10201/cmdshelf",
         },
       ],
+      head: [
+        {
+          tag: "meta",
+          attrs: {
+            name: "google-site-verification",
+            content: "l8W3npL0Bd8E1gy2hnV2ycNHPEGWqTbXMxEEP-qnpkI",
+          },
+        },
+      ],
       components: {
         SocialIcons: "./src/components/HeaderLinks.astro",
       },
