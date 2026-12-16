@@ -9,5 +9,5 @@ Official docs: [Git CLI reference](https://git-scm.com/docs)
 
 ## I want to...
 
-- [Initialize the repository](/cmdshelf/git/commands/#git-init)
+- [Initialize a repository](/cmdshelf/git/commands/#git-init)
 - [Clone a repository](/cmdshelf/git/commands/#git-clone)
