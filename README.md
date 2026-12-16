@@ -68,3 +68,7 @@ Pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first. The re
 ## License
 
 MIT
+
+## Disclaimer
+
+This is an independent reference guide and is not affiliated with, endorsed by, or sponsored by any of the documented tools or their respective maintainers. All product names, CLI tools, and trademarks are the property of their respective owners.
