@@ -17,7 +17,7 @@ git --help
 
 ## git init
 
-Create an empty Git repository or reinitialize an existing one.
+Create a new Git repository, or safely initialize an existing one again.
 
 **Use it to:** Start tracking a project folder with Git by creating its repository.
 
@@ -30,9 +30,9 @@ git init -b main
 <details>
 <summary>Arguments</summary>
 
-- `[<directory>]`: The directory to initialize.
+- `[<directory>]`: The directory where the Git repository is created.
   - **Default:** The current directory.
-  - **Note:** If the directory does not exist, it is created.
+  - **Note:** If the directory does not exist, it creates that directory before initializing.
 
 </details>
 
