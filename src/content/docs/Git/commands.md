@@ -39,11 +39,12 @@ git init -b main
 <details>
 <summary>Options</summary>
 
-- `-b <branch-name>`,`--initial-branch=<branch-name>`: Use `<branch-name>` for the initial branch in the newly created repository.
+- `-b <branch-name>`,`--initial-branch=<branch-name>`: Sets the name of the first branch in the new repository.
   - **Default:** `master`.
-- `--bare`: Create a bare repository.
-- `--template=<template-directory>`: Specify the directory from which templates will be used.
-- `-q`,`--quiet`: Only print error and warning messages; all other output will be suppressed.
+  - **Note:** Git plans to change the default to `main` in Git 3.0.
+- `--bare`: Creates a repository that holds only Git's internal data, with no working files to edit.
+- `-q`,`--quiet`: Hides normal output and shows only errors and warnings.
+- `--template=<template-directory>`: Copies the starting files for the new repository from this directory instead of the default template directory.
 
 </details>
 
