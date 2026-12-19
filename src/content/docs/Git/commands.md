@@ -50,7 +50,7 @@ git init -b main
 
 ## git clone
 
-Clone a repository into a new directory.
+Copy an existing repository into a new local directory.
 
 **Use it to:** Make a local copy of an existing repository and check out its initial branch.
 
@@ -63,10 +63,10 @@ git clone https://github.com/octocat/Hello-World.git MyFirstRepo
 <details>
 <summary>Arguments</summary>
 
-- `<repository>`: The (possibly remote) `<repository>` to clone from.
-- `[<directory>]`: The name of a new directory to clone into.
-  - **Default:** "humanish" part of the source repository (`repo` for `/path/to/repo.git` and `foo` for `host.xz:foo/.git`).
-  - **Note:** Cloning into an existing directory is only allowed if the directory is empty.
+- `<repository>`: The repository to copy from, given as a remote address or a local path.
+- `[<directory>]`: The folder where the copy is placed.
+  - **Default:** The repository's name taken from the source, without `.git` (`https://github.com/octocat/Hello-World.git` gives `Hello-World`).
+  - **Note:** You can clone into a folder that already exists only if it is empty.
 
 </details>
 
