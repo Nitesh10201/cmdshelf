@@ -79,5 +79,17 @@ git clone https://github.com/octocat/Hello-World.git MyFirstRepo
   - **Note:** This turns on `--single-branch`; add `--no-single-branch` to get the recent history of every branch. Submodules are not shallow unless you also pass `--shallow-submodules`.
 - `--recurse-submodules[=<pathspec>]`: Initializes and clones submodules right after the clone, limited to the paths you give.
   - **Note:** Without `=<pathspec>`, every submodule is initialized and cloned. You can repeat the option to give several paths.
+- `--single-branch`,`--no-single-branch`: Fetches the history of only one branch, either the one from `--branch` or the one the remote's `HEAD` points to.
+  - **Note:** If the remote's `HEAD` points at no branch, no remote-tracking branch is created. `--no-single-branch` turns this off.
+- `--filter=<filter-spec>`: Asks the server to send only some of the objects now and let Git fetch the rest later when it needs them (a partial clone).
+  - **Valid values:**
+    - `blob:none`: Leaves out all file contents until Git needs them.
+    - `blob:limit=<size>`: Leaves out every file whose size is `<size>` or larger. The size is in bytes and can end in `k`, `m` or `g`.
+    - `tree:<depth>`: Limits how many folder levels Git downloads, counted from the top. `tree:0` skips every folder and file, and `tree:1` keeps only the top folder and the files directly in it.
+    - `object:type=<type>`: Keeps only objects of the chosen type, which is `tag`, `commit`, `tree` or `blob`, and leaves out the rest.
+    - `sparse:oid=<blob-ish>`: Uses a sparse-checkout rules file stored in Git to leave out the files that checkout would not need.
+- `-q`,`--quiet`: Runs without showing progress output.
+- `--bare`: Creates a repository that holds only Git's data, with the folder itself as the Git directory instead of a `.git` subfolder inside it.
+  - **Note:** It implies `--no-checkout`, since there are no working files. Remote branches are copied directly as local branches, and no remote-tracking branches or related settings are created.
 
 </details>
