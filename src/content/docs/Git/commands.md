@@ -91,5 +91,11 @@ git clone https://github.com/octocat/Hello-World.git MyFirstRepo
 - `-q`,`--quiet`: Runs without showing progress output.
 - `--bare`: Creates a repository that holds only Git's data, with the folder itself as the Git directory instead of a `.git` subfolder inside it.
   - **Note:** It implies `--no-checkout`, since there are no working files. Remote branches are copied directly as local branches, and no remote-tracking branches or related settings are created.
+- `--mirror`: Copies every ref from the source, not only the branches, so the new repository mirrors it exactly.
+  - **Note:** It implies `--bare`. A later `git remote update` overwrites all of those refs to match the source.
+- `-n`,`--no-checkout`: Skips checking out files after the clone, so the folder has no working files.
+- `-o <name>`,`--origin <name>`: Uses `<name>` instead of `origin` as the remote name for the source repository.
+- `--sparse`: Checks out only the files in the top-level folder at first.
+  - **Note:** Run `git sparse-checkout` later to bring more folders into the working directory.
 
 </details>
