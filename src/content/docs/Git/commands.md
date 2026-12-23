@@ -97,5 +97,11 @@ git clone https://github.com/octocat/Hello-World.git MyFirstRepo
 - `-o <name>`,`--origin <name>`: Uses `<name>` instead of `origin` as the remote name for the source repository.
 - `--sparse`: Checks out only the files in the top-level folder at first.
   - **Note:** Run `git sparse-checkout` later to bring more folders into the working directory.
+- `--shallow-submodules`,`--no-shallow-submodules`: Makes every submodule that gets cloned shallow, with a depth of 1.
+- `--shallow-since=<date>`: Copies only the history made after the given date.
+- `--shallow-exclude=<ref>`: Copies the history but leaves out commits reachable from the given remote branch or tag.
+  - **Note:** You can repeat the option to exclude several refs.
+- `--also-filter-submodules`: Applies the `--filter` choice to the submodules as well.
+  - **Requires:** `--filter` and `--recurse-submodules`.
 
 </details>
