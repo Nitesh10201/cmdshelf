@@ -3,7 +3,7 @@ title: mise
 description: Polyglot development environment tool for managing a project's tools, environment variables, and tasks.
 ---
 
-mise installs a project's tools, sets its environment variables, and runs its tasks from one `mise.toml` that works in your shell, editor, and CI.
+With one `mise.toml` file, mise installs the tools a project needs, loads its environment variables and runs its tasks, whether you work in a terminal, an editor or CI.
 
 Official docs: [mise CLI reference](https://mise.jdx.dev/cli/)
 
